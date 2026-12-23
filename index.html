@@ -7,7 +7,10 @@
   <meta name="description" content="Smile Inc, consultorio dental en Atlixco, Puebla. Conoce nuestras especialidades y solicita tu cita.">
   <title>Smile Inc | Tu sonrisa, nuestra prioridad</title>
   <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flatpickr/4.6.13/flatpickr.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/flatpickr/4.6.13/flatpickr.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/flatpickr/4.6.13/l10n/es.js"></script>
+ <script type="module" src="script.js"></script>
 </head>
 <body>
 
@@ -285,6 +288,7 @@
             <label for="appointmentDate">Fecha *</label>
             <input id="appointmentDate" name="appointmentDate"
               type="date" required>
+              <p id="dateStatus" class="form-message" role="status" aria-live="polite"></p>
           </div>
           <div>
             <label for="appointmentTime">Horario *</label>

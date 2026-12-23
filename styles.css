@@ -1157,4 +1157,8 @@ p {
   .dark-mode .nav .dropdown-menu {
     background: var(--background);
   }
+  .form-message.is-blocked {
+  color: #c62828;
+  font-weight: bold;
+  }
 }
